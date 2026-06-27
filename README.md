@@ -33,13 +33,21 @@ The application supports:
    pip install -r requirements.txt
    ```
 
-3. Copy the example environment file and update it:
+3. Create a .env file with
+   LLM_PROVIDER=groq
+   GROQ_API_KEY
+   CHUNK_SIZE=512
+   CHUNK_OVERLAP=64
+   TOP_K=5
+   JWT_SECRET
+   JWT_EXPIRE_MINUTES=120 or your call
+   GROQ_MODEL=llama-3.3-70b-versatile
 
    ```bash
    copy .env.example .env
    ```
 
-4. Start the app:
+5. Start the app:
 
    ```bash
    uvicorn app.main:app --reload
@@ -71,27 +79,11 @@ The core routes include:
 - `/admin/users` for listing tenant users
 - `/admin/info` for checking app information
 
-## Project structure
 
-```text
-app/
-  main.py
-  config.py
-  auth.py
-  database.py
-  embeddings.py
-  llm.py
-  ingestion.py
-  vector_store.py
-  rag.py
-  models.py
-  routers/
-    auth_router.py
-    documents.py
-    query.py
-    admin.py
-```
 
 ## Notes
 
 This project is intended as a practical example of multi-tenant RAG with access control built in. It is not a full production platform out of the box, but it provides a solid starting point for building a more complete system.
+
+
+Made with love and hard-work <3 
