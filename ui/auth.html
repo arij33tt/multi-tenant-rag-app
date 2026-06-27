@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auth — Multi-Tenant RAG</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Auth</h1>
+      <p>Register or login to get your bearer token.</p>
+    </div>
+    <nav class="nav-bar">
+      <a href="index.html">Home</a>
+      <a href="upload.html">Upload</a>
+      <a href="documents.html">Documents</a>
+      <a href="query.html">Query</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="split">
+        <div>
+          <h2>Register</h2>
+          <label>Username <input id="register-username" autocomplete="username" /></label>
+          <label>Password <input id="register-password" type="password" autocomplete="new-password" /></label>
+          <label>Tenant ID <input id="register-tenant" value="tenant-a" /></label>
+          <label>Role <input id="register-role" value="hr" /></label>
+          <button id="register-button">Register</button>
+          <div class="result" id="register-result"></div>
+        </div>
+
+        <div>
+          <h2>Login</h2>
+          <label>Username <input id="login-username" autocomplete="username" /></label>
+          <label>Password <input id="login-password" type="password" autocomplete="current-password" /></label>
+          <button id="login-button">Login</button>
+          <div class="result" id="login-result"></div>
+        </div>
+      </div>
+
+      <div class="token-card">
+        <label>Auth status</label>
+        <div id="auth-status" class="result"></div>
+        <button id="logout-button" type="button">Logout</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

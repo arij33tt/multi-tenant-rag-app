@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Query — Multi-Tenant RAG</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Chat</h1>
+      <p>Ask your tenant documents questions with a chat-style interface.</p>
+    </div>
+    <nav class="nav-bar">
+      <a href="index.html">Home</a>
+      <a href="auth.html">Auth</a>
+      <a href="upload.html">Upload</a>
+      <a href="documents.html">Documents</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card chat-card">
+      <div id="chat-messages" class="chat-messages"></div>
+      <form id="chat-form" class="chat-form">
+        <textarea id="query-text" placeholder="Type your question here..." rows="2"></textarea>
+        <button type="submit" id="query-button">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="query.js"></script>
+</body>
+</html>

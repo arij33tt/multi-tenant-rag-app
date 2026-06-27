@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documents — Multi-Tenant RAG</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Documents</h1>
+      <p>View and delete tenant documents.</p>
+    </div>
+    <nav class="nav-bar">
+      <a href="index.html">Home</a>
+      <a href="auth.html">Auth</a>
+      <a href="upload.html">Upload</a>
+      <a href="query.html">Query</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <button id="list-documents-button">Refresh Document List</button>
+      <div id="documents-list"></div>
+      <div class="result" id="documents-result"></div>
+    </section>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="documents.js"></script>
+</body>
+</html>
